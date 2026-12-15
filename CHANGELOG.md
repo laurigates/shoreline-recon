@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.7.2](https://github.com/laurigates/shoreline-recon/compare/v0.7.1...v0.7.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** bump serde_json to 1.0.157 for RUSTSEC-2026-0649/0650/0659 ([2018af3](https://github.com/laurigates/shoreline-recon/commit/2018af35ed6a00f3fcee53647de1cd9c0be7f4e3))
+* **deps:** bump serde_json to 1.0.157 for three RUSTSEC advisories ([#143](https://github.com/laurigates/shoreline-recon/issues/143)) ([2018af3](https://github.com/laurigates/shoreline-recon/commit/2018af35ed6a00f3fcee53647de1cd9c0be7f4e3))
+
 ## [0.7.1](https://github.com/laurigates/shoreline-recon/compare/v0.7.0...v0.7.1) (2026-11-12)
 
 
