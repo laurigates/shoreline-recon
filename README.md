@@ -63,6 +63,7 @@ completions; for the others, see [shell completions](docs/usage.md#shell-complet
 | [Pipeline](docs/pipeline.md) | what each stage does, backends, technology |
 | [Development](docs/development.md) | building, testing, project layout, releases, contributing |
 | [Kickoff](docs/kickoff.md) | design and milestones |
+| [Requirements](docs/prds/project-overview.md) | requirement codes; status in the [feature tracker](docs/blueprint/feature-tracker.json) |
 | [Decisions](docs/adr/) | architecture decision records |
 
 ## License
