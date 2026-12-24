@@ -6,10 +6,10 @@
 # Built and pushed by .github/workflows/containers.yml.
 FROM nvidia/cuda:13.0.2-devel-ubuntu24.04@sha256:5dc1bca23d05bd37b011be68ec470c03b403a5da07ec3a86e41af9470e9d0cc6 AS build
 
-# BtbN static GPL build of the FFmpeg 9.0 release branch (includes libsvtav1). The dated
-# autobuild releases are kept, unlike `latest`, which the spike used.
-ARG FFMPEG_URL=https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-25-13-00/ffmpeg-n9.0.2-36-g6882969ce9-linux64-gpl-9.0.tar.xz
-ARG FFMPEG_SHA256=fdcc15b1ba538ee94c087c1ce9c1efe166cfe392beb362ccb778f595065365cc
+# BtbN static GPL build of the FFmpeg 9.0 release branch (includes libsvtav1). Pin a month-end
+# autobuild: BtbN deletes the other dated releases after about two weeks.
+ARG FFMPEG_URL=https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-10-31-12-59/ffmpeg-n9.0.2-39-g7adfbe40dc-linux64-gpl-9.0.tar.xz
+ARG FFMPEG_SHA256=73e29a56974ae5a651133a04584c7483b21afe941e17dc91d79814a758b608d3
 
 ENV DEBIAN_FRONTEND=noninteractive \
     UV_PROJECT_ENVIRONMENT=/opt/venv \

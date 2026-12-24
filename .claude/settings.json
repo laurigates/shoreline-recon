@@ -25,6 +25,7 @@
   },
   "enabledPlugins": {
     "code-quality-plugin@laurigates-claude-plugins": true,
+    "blueprint-plugin@laurigates-claude-plugins": true,
     "configure-plugin@laurigates-claude-plugins": true,
     "container-plugin@laurigates-claude-plugins": true,
     "documentation-plugin@laurigates-claude-plugins": true,
