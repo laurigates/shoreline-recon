@@ -10,6 +10,7 @@ components:
   tests: "2025.1"
   linting: "2025.1"
   formatting: "2025.1"
+  pre-commit: "2025.1"
   justfile: "2025.1"
   readme: "2025.1"
   readme_style: "standard"
@@ -23,5 +24,3 @@ deviations:
     reason: "Four tool images built by containers.yml (ADR-0006, ADR-0011), not one app image"
   - component: integration-tests
     reason: "nextest integration profile (.config/nextest.toml) instead of a separate suite"
-  - component: pre-commit
-    reason: "Not adopted; fmt, clippy and tests run via just check and CI"

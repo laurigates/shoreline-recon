@@ -1,0 +1,182 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-12-22",
+  "project": "shoreline-recon",
+  "source_document": "docs/prds/project-overview.md",
+  "current_phase": "phase-5",
+  "phases": [
+    {
+      "id": "phase-0",
+      "name": "M0 Spike",
+      "status": "complete"
+    },
+    {
+      "id": "phase-1",
+      "name": "M1 Core",
+      "status": "complete"
+    },
+    {
+      "id": "phase-2",
+      "name": "M2 SfM",
+      "status": "complete"
+    },
+    {
+      "id": "phase-3",
+      "name": "M3 Dense and splat",
+      "status": "complete"
+    },
+    {
+      "id": "phase-4",
+      "name": "M4 Post and export",
+      "status": "complete"
+    },
+    {
+      "id": "phase-5",
+      "name": "M5 and later: optional work and alternative backends",
+      "status": "not_started"
+    }
+  ],
+  "features": {
+    "FR-1.1": {
+      "title": "Workspace, `Stage` trait and stage DAG",
+      "status": "complete",
+      "phase": "phase-1",
+      "notes": "crates/core"
+    },
+    "FR-1.2": {
+      "title": "Content-addressed stage cache and run manifest",
+      "status": "complete",
+      "phase": "phase-1",
+      "notes": "crates/core; ADR-0004"
+    },
+    "FR-1.3": {
+      "title": "`ToolRunner` for local, container, SSH and detached tools",
+      "status": "complete",
+      "phase": "phase-1",
+      "notes": "crates/core; ADR-0003, ADR-0009, ADR-0019"
+    },
+    "FR-1.4": {
+      "title": "CLI, config layers, progress and time estimates",
+      "status": "complete",
+      "phase": "phase-1",
+      "notes": "crates/cli; ADR-0017, ADR-0018"
+    },
+    "FR-1.5": {
+      "title": "Frames from video or photos, with blur filter and near-duplicate removal",
+      "status": "complete",
+      "phase": "phase-1",
+      "notes": "crates/frames; ADR-0005"
+    },
+    "FR-1.6": {
+      "title": "Water, sky and transient-object masks from the OneFormer container",
+      "status": "complete",
+      "phase": "phase-1",
+      "notes": "crates/masks; ADR-0006, ADR-0007"
+    },
+    "FR-1.7": {
+      "title": "ONNX (`ort`) masks backend",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "The config rejects it as not implemented",
+      "github_issues": [
+        11
+      ]
+    },
+    "FR-1.8": {
+      "title": "Temporally consistent masks (SAM 2)",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "`masks.temporal` is rejected by the config"
+    },
+    "FR-2.1": {
+      "title": "COLMAP SfM with masks, model metrics and quality gates",
+      "status": "complete",
+      "phase": "phase-2",
+      "notes": "crates/sfm; ADR-0010"
+    },
+    "FR-2.2": {
+      "title": "Vocabulary-tree loop detection and DSP-SIFT",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "No code",
+      "github_issues": [
+        9
+      ]
+    },
+    "FR-2.3": {
+      "title": "Alternative SfM backends: GLOMAP, hloc",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "The sfm stage accepts only `colmap`"
+    },
+    "FR-3.1": {
+      "title": "Dense mesh with OpenMVS",
+      "status": "complete",
+      "phase": "phase-3",
+      "notes": "crates/dense; ADR-0008, ADR-0011"
+    },
+    "FR-3.2": {
+      "title": "Gaussian splats with Brush",
+      "status": "complete",
+      "phase": "phase-3",
+      "notes": "crates/splat; ADR-0008, ADR-0011"
+    },
+    "FR-3.3": {
+      "title": "Brush evaluation metrics in the report",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "No code",
+      "github_issues": [
+        7
+      ]
+    },
+    "FR-3.4": {
+      "title": "Alternative dense and splat backends: COLMAP MVS, Nerfstudio",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "The stages accept only `openmvs` and `brush`"
+    },
+    "FR-4.1": {
+      "title": "Water plane, below-water removal, cleanup and splat culling",
+      "status": "complete",
+      "phase": "phase-4",
+      "notes": "crates/post; ADR-0012"
+    },
+    "FR-4.2": {
+      "title": "Showcase video from the splats",
+      "status": "complete",
+      "phase": "phase-4",
+      "notes": "ADR-0008, ADR-0013"
+    },
+    "FR-4.3": {
+      "title": "GLB, PLY and SPZ export with `report.json` and a local viewer",
+      "status": "complete",
+      "phase": "phase-4",
+      "notes": "ADR-0014, ADR-0015"
+    },
+    "FR-5.1": {
+      "title": "Hosted web viewer",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "No code",
+      "github_issues": [
+        47
+      ]
+    },
+    "FR-5.2": {
+      "title": "Batch execution on Argo Workflows",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "No code",
+      "github_issues": [
+        48
+      ]
+    },
+    "FR-5.3": {
+      "title": "Golden mask, synthetic ground-truth and report regression tests",
+      "status": "not_started",
+      "phase": "phase-5",
+      "notes": "In the kickoff testing strategy; no code"
+    }
+  }
+}

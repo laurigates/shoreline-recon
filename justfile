@@ -21,6 +21,10 @@ check:
     python3 -m unittest discover -s scripts -p 'test_*.py'
     cd containers/segmentation && uv run --no-project --index https://download.pytorch.org/whl/cpu --with torch==2.14.1 --with numpy==2.5.4 --with pillow==13.0.0 --with scipy==1.18.1 --with pytest==9.2.0 pytest -q test_regions.py test_class_scores.py
 
+# Run the pre-commit hooks on every file (install them once with `pre-commit install`)
+pre-commit:
+    pre-commit run --all-files
+
 # Regenerate the shell completion scripts shipped in the release archives
 completions:
     cargo build -q -p shoreline-recon
