@@ -41,3 +41,9 @@ indent_size = 4
 # Two trailing spaces are a line break in Markdown.
 [*.md]
 trim_trailing_whitespace = false
+
+# Fixtures are kept byte for byte.
+[tests/fixtures/**]
+end_of_line = unset
+insert_final_newline = unset
+trim_trailing_whitespace = unset
