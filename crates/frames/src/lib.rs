@@ -2,7 +2,7 @@
 //! the long edge capped at `frames.max_long_edge`, and frames blurrier than
 //! `frames.blur_threshold` moved aside (ADR-0005). Photo-directory input
 //! converts each image to a numbered JPEG with EXIF orientation applied and
-//! the EXIF focal length preserved; near-duplicate dropping is #10.
+//! the EXIF focal length preserved; near-duplicates are dropped (#10).
 //!
 //! Output: `images/00001.jpg…` (kept), `rejected/` (too blurry),
 //! `frames.csv` (every frame's score), `logs/ffmpeg.log` (video input only).

@@ -1,0 +1,170 @@
+{
+  "format_version": "3.5.0",
+  "created_at": "2026-12-22T21:00:00Z",
+  "updated_at": "2026-12-22T21:00:00Z",
+  "created_by": {
+    "blueprint_plugin": "3.52.9"
+  },
+  "project": {
+    "name": "shoreline-recon",
+    "type": "personal",
+    "detected_stack": [
+      "rust",
+      "docker",
+      "python"
+    ]
+  },
+  "structure": {
+    "has_prds": true,
+    "has_adrs": true,
+    "has_prps": false,
+    "has_work_orders": false,
+    "has_modular_rules": true,
+    "has_feature_tracker": true,
+    "has_document_detection": false,
+    "claude_md_mode": "both",
+    "generated_rules_path": ".claude/rules/blueprint/"
+  },
+  "feature_tracker": {
+    "file": "feature-tracker.json",
+    "source_document": "docs/prds/project-overview.md",
+    "sync_targets": []
+  },
+  "generated": {
+    "rules": {},
+    "commands": {}
+  },
+  "custom_overrides": {
+    "skills": [],
+    "commands": []
+  },
+  "validation": {
+    "adr_dirs": [
+      "docs/adr"
+    ]
+  },
+  "automation": {
+    "autonomy_level": 0,
+    "interaction_mode": "normal",
+    "work_orders": {
+      "auto_draft": false,
+      "auto_execute": false
+    }
+  },
+  "task_registry": {
+    "derive-plans": {
+      "enabled": true,
+      "auto_run": false,
+      "last_completed_at": null,
+      "last_result": null,
+      "schedule": "weekly",
+      "stats": {},
+      "context": {}
+    },
+    "derive-rules": {
+      "enabled": true,
+      "auto_run": false,
+      "last_completed_at": null,
+      "last_result": null,
+      "schedule": "weekly",
+      "stats": {},
+      "context": {}
+    },
+    "generate-rules": {
+      "enabled": true,
+      "auto_run": false,
+      "last_completed_at": null,
+      "last_result": null,
+      "schedule": "on-change",
+      "stats": {},
+      "context": {}
+    },
+    "adr-validate": {
+      "enabled": true,
+      "auto_run": false,
+      "last_completed_at": null,
+      "last_result": null,
+      "schedule": "weekly",
+      "stats": {},
+      "context": {}
+    },
+    "feature-tracker-sync": {
+      "enabled": true,
+      "auto_run": false,
+      "last_completed_at": null,
+      "last_result": null,
+      "schedule": "daily",
+      "stats": {},
+      "context": {
+        "source_document": "docs/prds/project-overview.md"
+      }
+    },
+    "sync-ids": {
+      "enabled": true,
+      "auto_run": false,
+      "last_completed_at": null,
+      "last_result": null,
+      "schedule": "on-change",
+      "stats": {},
+      "context": {}
+    },
+    "claude-md": {
+      "enabled": false,
+      "auto_run": false,
+      "last_completed_at": null,
+      "last_result": null,
+      "schedule": "on-change",
+      "stats": {},
+      "context": {
+        "disabled_reason": "CLAUDE.md is hand-written"
+      }
+    },
+    "curate-docs": {
+      "enabled": false,
+      "auto_run": false,
+      "last_completed_at": null,
+      "last_result": null,
+      "schedule": "on-demand",
+      "stats": {},
+      "context": {}
+    }
+  },
+  "id_registry": {
+    "last_prd": 1,
+    "last_prp": 0,
+    "documents": {
+      "PRD-001": {
+        "path": "docs/prds/project-overview.md",
+        "title": "shoreline-recon: water-aware reconstruction pipeline",
+        "status": "Active",
+        "relates_to": [],
+        "github_issues": [
+          7,
+          9,
+          11,
+          47,
+          48
+        ],
+        "created": "2026-12-22"
+      }
+    },
+    "github_issues": {
+      "7": [
+        "PRD-001"
+      ],
+      "9": [
+        "PRD-001"
+      ],
+      "11": [
+        "PRD-001"
+      ],
+      "47": [
+        "PRD-001"
+      ],
+      "48": [
+        "PRD-001"
+      ]
+    }
+  },
+  "upgrade_history": []
+}
