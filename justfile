@@ -13,19 +13,40 @@ datasets := if env("SHORELINE_DATASETS", "") == "" { `scripts/datasets.sh config
 default:
     @just --list
 
-# Format, lint and unit-test the Rust workspace
-check:
+# Lint and unit-test the workspace
+[group('quality')]
+check: lint test
+
+# Check formatting and run clippy with warnings as errors
+[group('quality')]
+lint:
     cargo fmt --all --check
     cargo clippy --workspace --all-targets -- -D warnings
+
+# Format the Rust code
+[group('quality')]
+fmt:
+    cargo fmt --all
+
+# Unit-test the Rust workspace, the scripts and the segmentation container
+[group('quality')]
+test:
     cargo nextest run
     python3 -m unittest discover -s scripts -p 'test_*.py'
     cd containers/segmentation && uv run --no-project --index https://download.pytorch.org/whl/cpu --with torch==2.14.1 --with numpy==2.5.4 --with pillow==13.0.0 --with scipy==1.18.1 --with pytest==9.2.0 pytest -q test_regions.py test_class_scores.py
 
+# Remove cargo build output; work/ and tmp/ stay
+[group('quality')]
+clean:
+    cargo clean
+
 # Run the pre-commit hooks on every file (install them once with `pre-commit install`)
+[group('quality')]
 pre-commit:
     pre-commit run --all-files
 
 # Regenerate the shell completion scripts shipped in the release archives
+[group('quality')]
 completions:
     cargo build -q -p shoreline-recon
     mkdir -p crates/cli/completions

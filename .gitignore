@@ -8,3 +8,11 @@
 __pycache__/
 .claude/worktrees/
 docs/blueprint/work-orders/
+
+# Claude Code runtime state (managed by /configure:gitignore)
+/worktrees/
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+
+# OS metadata (managed by /configure:gitignore)
+.DS_Store
