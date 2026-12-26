@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.4](https://github.com/laurigates/shoreline-recon/compare/v0.7.3...v0.7.4) (2026-12-24)
+
+
+### Bug Fixes
+
+* **containers:** pin a month-end FFmpeg build that upstream keeps ([4cca9ef](https://github.com/laurigates/shoreline-recon/commit/4cca9ef9f5b1b392c2bda61d1f24c3233c478deb))
+
 ## [0.7.3](https://github.com/laurigates/shoreline-recon/compare/v0.7.2...v0.7.3) (2026-12-17)
 
 
